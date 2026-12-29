@@ -1,5 +1,6 @@
 import ProjectCard from "@/components/ui/ProjectCard";
 import FeaturedProject from "@/components/ui/FeaturedProject";
+import UniverseShowcase from "@/components/ui/UniverseShowcase";
 import SectionTitle from "@/components/ui/SectionTitle";
 
 export default function Projects() {
@@ -92,6 +93,10 @@ export default function Projects() {
             ]}
           />
 
+        </div>
+
+        <div className="mt-6" data-reveal>
+          <UniverseShowcase />
         </div>
 
       </div>
