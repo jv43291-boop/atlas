@@ -10,6 +10,7 @@ import {
 } from "@/lib/site";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import MobileCta from "@/components/layout/MobileCta";
 import MotionRoot from "@/components/motion/MotionRoot";
 import "./globals.css";
 
@@ -149,6 +150,7 @@ export default function RootLayout({
         <Navbar />
         {children}
         <Footer />
+        <MobileCta />
         <MotionRoot />
         {UMAMI_WEBSITE_ID && (
           <Script

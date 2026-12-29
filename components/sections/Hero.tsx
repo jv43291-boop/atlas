@@ -1,6 +1,7 @@
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowDown, MessageCircle } from "lucide-react";
 import HeroField from "@/components/motion/HeroField";
 import StatusCard from "@/components/motion/StatusCard";
+import { WHATSAPP_ORCAMENTO } from "@/lib/site";
 
 // Cada letra entra com um pequeno atraso. O atraso cresce um pouco menos a
 // cada letra, para a linha "chegar" como uma onda e não como um metrônomo.
@@ -30,13 +31,13 @@ export default function Hero() {
       <div className="pf-hero__inner">
         <div className="pf-hero__main">
           <p className="atlas-kicker pf-enter" style={{ "--d": "80ms" } as React.CSSProperties}>
-            Desenvolvedor freelancer · Manaus, AM
+            João Victor Magalhães · Manaus, AM
           </p>
 
-          <h1 className="pf-name" aria-label="João Victor Pinheiro Magalhães">
-            <span className="pf-name__line"><Letters text="João Victor" start={160} /></span>
-            <span className="pf-name__line pf-name__line--serif"><Letters text="Pinheiro" start={420} /></span>
-            <span className="pf-name__line"><Letters text="Magalhães" start={620} /></span>
+          <h1 className="pf-name" aria-label="Sua empresa sem depender de planilha.">
+            <span className="pf-name__line"><Letters text="Sua empresa" start={160} /></span>
+            <span className="pf-name__line pf-name__line--serif"><Letters text="sem depender" start={420} /></span>
+            <span className="pf-name__line"><Letters text="de planilha." start={620} /></span>
           </h1>
 
           <div className="pf-hero__rule pf-enter" style={{ "--d": "900ms" } as React.CSSProperties} aria-hidden="true" />
@@ -45,26 +46,35 @@ export default function Hero() {
             Sistemas, sites e automações para pequenas empresas
           </h2>
           <p className="pf-hero__lead pf-enter" style={{ "--d": "1040ms" } as React.CSSProperties}>
-            Do orçamento à entrega, com uma pessoa só pra falar: eu desenho,
-            construo, publico e mantenho — da tela ao banco de dados.
+            Sou o João Victor, desenvolvedor freelancer. Do orçamento à entrega,
+            você fala com uma pessoa só: eu desenho, construo, publico e
+            mantenho.
           </p>
 
           <div className="pf-hero__cta pf-enter" style={{ "--d": "1100ms" } as React.CSSProperties}>
-            <a href="#services" className="atlas-button-primary" data-magnetic>
-              Ver serviços <ArrowDown size={16} aria-hidden="true" />
+            <a
+              href={WHATSAPP_ORCAMENTO}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-umami-event="whatsapp"
+              data-umami-event-origem="hero"
+              className="atlas-button-primary"
+              data-magnetic
+            >
+              Pedir orçamento <MessageCircle size={16} aria-hidden="true" />
             </a>
             <a href="#projects" className="atlas-button-secondary" data-magnetic>
-              Explorar projetos <ArrowUpRight size={16} aria-hidden="true" />
+              Ver projetos <ArrowDown size={16} aria-hidden="true" />
             </a>
           </div>
         </div>
 
-        <div className="pf-hero__side pf-enter" style={{ "--d": "760ms" } as React.CSSProperties}>
+        <div className="pf-hero__side pf-enter hidden lg:block" style={{ "--d": "760ms" } as React.CSSProperties}>
           <StatusCard />
         </div>
       </div>
 
-      <a href="#about" className="pf-scrollcue" aria-label="Rolar para Sobre">
+      <a href="#services" className="pf-scrollcue" aria-label="Rolar para Serviços">
         <span>Role</span>
         <span className="pf-scrollcue__track" aria-hidden="true"><span /></span>
       </a>

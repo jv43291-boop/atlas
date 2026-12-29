@@ -7,10 +7,10 @@ import { useEffect, useState } from "react";
 
 const links = [
   { href: "/#hero", id: "hero", label: "Home" },
-  { href: "/#about", id: "about", label: "Sobre" },
   { href: "/#services", id: "services", label: "Serviços" },
-  { href: "/#process", id: "process", label: "Como trabalho" },
   { href: "/#projects", id: "projects", label: "Projetos" },
+  { href: "/#process", id: "process", label: "Como trabalho" },
+  { href: "/#about", id: "about", label: "Sobre" },
   { href: "/#stack", id: "stack", label: "Stack" },
   { href: "/#contact", id: "contact", label: "Contato" },
 ];

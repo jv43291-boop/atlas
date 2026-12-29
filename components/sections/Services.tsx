@@ -9,8 +9,7 @@ import {
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import SectionTitle from "@/components/ui/SectionTitle";
-
-const WHATSAPP_NUMBER = "5592984337079";
+import { whatsappUrl } from "@/lib/site";
 
 type Service = {
   id: string;
@@ -72,7 +71,7 @@ const services: Service[] = [
 
 function whatsappLink(service: string) {
   const text = `Olá João! Vi seu site e tenho interesse em: ${service}.`;
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  return whatsappUrl(text);
 }
 
 export default function Services() {
@@ -83,7 +82,7 @@ export default function Services() {
     >
       <div className="mx-auto max-w-[1440px]">
         <SectionTitle
-          kicker="02 / Serviços"
+          kicker="01 / Serviços"
           line1="Serviços para"
           line2="tirar do papel."
           intro={

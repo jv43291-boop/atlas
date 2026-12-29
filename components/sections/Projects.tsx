@@ -11,14 +11,14 @@ export default function Projects() {
     >
       <div className="mx-auto max-w-[1440px]">
         <SectionTitle
-          kicker="05 / Projetos"
+          kicker="02 / Projetos"
           line1="Projetos que"
-          line2="marcam evolução."
+          line2="já saíram do papel."
           intro={
             <>
-              Alguns sistemas que construí, do controle de acesso de um órgão
-              público a uma plataforma de gestão com cobrança e integração com
-              câmeras. Clique em cada um pra ver telas e detalhes.
+              Do controle de acesso de um órgão público a uma plataforma com
+              cobrança e integração com câmeras. Clique em cada um pra ver
+              telas e detalhes.
             </>
           }
         />
@@ -30,7 +30,6 @@ export default function Projects() {
             description="Plataforma SaaS multiempresa para gestão de estacionamentos: portaria com leitura de placas (LPR), mensalistas com cobrança e Pix automático, várias unidades por empresa, auditoria, LGPD e permissões por perfil. É o projeto mais completo que construí até agora — e continua em evolução."
             image="/images/projects/atlas-parking/painel.webp"
             href="/projetos/atlas-parking"
-            sourceUrl="https://github.com/jv43291-boop/Atlas-Parking"
             technologies={[
               "PHP 8.2",
               "MySQL 8.4",
@@ -50,6 +49,20 @@ export default function Projects() {
         <div className="pf-stagger mt-6 grid gap-6 md:grid-cols-2 xl:grid-cols-3" data-reveal>
 
           <ProjectCard
+            title="Estacionamento do CREA-AM"
+            badge="🏛️ Em uso no CREA-AM"
+            description="Controle de acesso ao estacionamento do CREA-AM: funcionários, visitantes, registro de entrada e saída e auditoria. Em produção."
+            image="/images/projects/crea/dashboard.webp"
+            href="/projetos/sistema-crea"
+            technologies={[
+              "PHP",
+              "MySQL",
+              "PDO",
+              "Bootstrap 5",
+            ]}
+          />
+
+          <ProjectCard
             title="Sistema Escolar"
             badge="🎓 Gestão escolar"
             description="Sistema para escolas: cadastro de alunos, professores e disciplinas, lançamento de notas e painel de acompanhamento."
@@ -60,21 +73,6 @@ export default function Projects() {
               "MySQL",
               "PDO",
               "Bootstrap 5",
-            ]}
-          />
-
-          <ProjectCard
-            title="Sistema de Estacionamento - CREA-AM"
-            badge="🏛️ Em uso no CREA-AM"
-            description="Controle de acesso ao estacionamento do CREA-AM: funcionários, visitantes, registro de entrada e saída e auditoria. Em produção."
-            image="/images/projects/crea.webp"
-            href="/projetos/sistema-crea"
-            technologies={[
-              "PHP",
-              "MySQL",
-              "PDO",
-              "Bootstrap 5",
-              "Singleton",
             ]}
           />
 

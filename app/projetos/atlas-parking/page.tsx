@@ -4,6 +4,7 @@ import ProjectHero from "@/components/project/ProjectHero";
 import ProjectTechnologies from "@/components/project/ProjectTechnologies";
 import ProjectFeatures from "@/components/project/ProjectFeatures";
 import ProjectGallery from "@/components/project/ProjectGallery";
+import { whatsappUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Atlas Parking — Plataforma SaaS de Gestão de Estacionamentos",
@@ -173,12 +174,14 @@ export default function AtlasParkingPage() {
       <section className="px-6 pb-24 lg:px-10">
         <div className="mx-auto flex max-w-[1440px] flex-wrap gap-3">
           <a
-            href="https://github.com/jv43291-boop/Atlas-Parking"
+            href={whatsappUrl("Olá João! Vi o Atlas Parking e quero saber mais.")}
             target="_blank"
             rel="noopener noreferrer"
+            data-umami-event="whatsapp"
+            data-umami-event-origem="atlas-parking"
             className="atlas-button-primary"
           >
-            Ver código no GitHub
+            Quero saber mais
           </a>
           <Link href="/#projects" className="atlas-button-secondary">
             ← Voltar aos projetos

@@ -22,9 +22,9 @@ export default function AtlasPage() {
     <main id="conteudo" className="project-page min-h-screen">
 
       <ProjectHero
-        badge="🌍 Projeto Atual"
+        badge="💼 Este site"
         title="Atlas"
-        subtitle="O Atlas é meu portfólio profissional e também o projeto mais ambicioso que desenvolvi até o momento. Ele reúne meus projetos, demonstra minha evolução como desenvolvedor e continua sendo atualizado conforme adquiro novos conhecimentos e experiências."
+        subtitle="O site em que você está agora: portfólio e página de serviços, com animações próprias, publicação automática e pensado para abrir bem no celular."
     
       />
 
@@ -36,11 +36,10 @@ export default function AtlasPage() {
           </h2>
 
           <p className="mt-6 max-w-4xl leading-8 text-slate-400">
-            O Atlas foi criado para representar minha trajetória como
-            desenvolvedor. Mais do que um simples portfólio, ele funciona
-            como um ambiente onde aplico novas tecnologias, boas práticas
-            de desenvolvimento, componentização, organização de código e
-            melhorias constantes de interface e experiência do usuário.
+            O Atlas mostra na prática o que entrego em um site: carregamento
+            leve, layout que se adapta a qualquer tela, cuidado com
+            acessibilidade e preparo para o Google. As animações foram feitas
+            sem biblioteca externa e respeitam quem prefere menos movimento.
           </p>
 
         </div>
@@ -63,14 +62,14 @@ export default function AtlasPage() {
       <ProjectFeatures
         title="Principais Características"
         features={[
-          "Portfólio responsivo",
-          "Arquitetura baseada em componentes",
-          "Galeria de projetos",
-          "Modal para visualização de imagens",
-          "Navegação entre páginas",
-          "Design moderno",
-          "Código organizado",
-          "Projeto em evolução contínua",
+          "Layout para celular, tablet e computador",
+          "Site estático, sem servidor para manter",
+          "Publicação automática a cada alteração",
+          "Animações próprias, sem biblioteca externa",
+          "Respeito à preferência de movimento reduzido",
+          "Dados estruturados e sitemap para o Google",
+          "Estatísticas de acesso sem cookies",
+          "Botões de WhatsApp com a mensagem pronta",
         ]}
       />
 
@@ -95,9 +94,7 @@ export default function AtlasPage() {
     </h2>
 
     <p className="mt-4 max-w-3xl leading-8 text-slate-400">
-      Abaixo está a tela inicial do Atlas. Como este projeto é o próprio
-      portfólio que você está navegando, uma única prévia é suficiente para
-      apresentar sua identidade visual e organização.
+      A tela inicial do site.
     </p>
 
     <div className="relative mt-8 aspect-video overflow-hidden border border-blue-400/25 transition hover:border-blue-400/60">
@@ -116,23 +113,6 @@ export default function AtlasPage() {
 
 </section>
 
-      <section className="px-6 py-16">
-        <div className="atlas-panel mx-auto max-w-6xl p-8 transition hover:border-blue-400/60">
-
-          <h2 className="text-3xl font-bold text-white">
-            🚀 Desenvolvimento Contínuo
-          </h2>
-
-          <p className="mt-6 leading-8 text-slate-400">
-            O Atlas é um projeto de longo prazo. Sempre que aprendo uma nova
-            tecnologia, desenvolvo uma nova solução ou concluo um novo projeto,
-            ele é atualizado para refletir minha evolução como desenvolvedor.
-            Dessa forma, este portfólio permanece vivo e acompanha meu
-            crescimento profissional.
-          </p>
-
-        </div>
-      </section>
 
       <section className="px-6 pb-24">
         <div className="mx-auto max-w-6xl">
