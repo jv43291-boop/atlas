@@ -32,6 +32,15 @@ export const GOOGLE_SITE_VERIFICATION = "m_JGG2xTFX8sTwBLIH-KKS77aKEIYzFxPPDYevL
 /** Perfil da Empresa no Google (link público de compartilhamento). */
 export const GOOGLE_BUSINESS_URL = "https://share.google/W8PtBuWiasreSZ3Db";
 
+/** WhatsApp de contato (com código do país) e link com a mensagem já escrita. */
+export const WHATSAPP_NUMBER = "5592984337079";
+export function whatsappUrl(message: string): string {
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+export const WHATSAPP_ORCAMENTO = whatsappUrl(
+  "Olá João! Vi seu site e quero pedir um orçamento.",
+);
+
 export function withBasePath(path: string): string {
   if (!path.startsWith("/")) return path;
   return `${BASE_PATH}${path}`;

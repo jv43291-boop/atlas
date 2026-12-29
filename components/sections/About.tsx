@@ -10,7 +10,7 @@ export default function About() {
       className="atlas-section px-6 py-28 lg:px-10 lg:py-36"
     >
       <div className="mx-auto max-w-[1440px]">
-        <SectionTitle kicker="01 / Sobre" line1="Quem vai fazer" line2="o seu projeto." />
+        <SectionTitle kicker="04 / Sobre" line1="Quem vai fazer" line2="o seu projeto." />
 
         <div className="mt-16 grid gap-12 lg:grid-cols-[0.7fr_1fr] lg:items-center">
           <div className="relative mx-auto w-full max-w-md" data-reveal>

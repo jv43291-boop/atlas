@@ -10,11 +10,11 @@ export default function Home() {
   return (
       <main id="conteudo">
         <Hero />
-        <About />
         <Services />
-        <Process />
-        <Stack />
         <Projects />
+        <Process />
+        <About />
+        <Stack />
         <Contact />
       </main>
   );

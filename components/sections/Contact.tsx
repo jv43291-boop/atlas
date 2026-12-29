@@ -1,5 +1,5 @@
 import { Mail, Code, User, FileText, MessageCircle, MapPin } from "lucide-react";
-import { withBasePath, GOOGLE_BUSINESS_URL } from "@/lib/site";
+import { withBasePath, GOOGLE_BUSINESS_URL, WHATSAPP_ORCAMENTO } from "@/lib/site";
 
 export default function Contact() {
   return (
@@ -21,7 +21,7 @@ export default function Contact() {
           </p>
           <div data-reveal data-reveal-d="2">
             <a
-              href="https://wa.me/5592984337079?text=Olá%20João!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade."
+              href={WHATSAPP_ORCAMENTO}
               target="_blank"
               rel="noopener noreferrer"
               data-umami-event="whatsapp"
@@ -95,7 +95,7 @@ export default function Contact() {
 
           {/* WhatsApp */}
           <a
-            href="https://wa.me/5592984337079?text=Olá%20João!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade."
+            href={WHATSAPP_ORCAMENTO}
             target="_blank"
             rel="noopener noreferrer"
             data-umami-event="whatsapp"
@@ -110,7 +110,7 @@ export default function Contact() {
             </h3>
 
             <p className="mt-3 text-sm text-slate-500 group-hover:text-slate-300">
-              Disponível para contato profissional
+              (92) 98433-7079
             </p>
           </a>
 

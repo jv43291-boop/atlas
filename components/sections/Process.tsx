@@ -1,10 +1,9 @@
 import { MessageSquare, FileCheck, Layers, LifeBuoy, ArrowUpRight } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import SectionTitle from "@/components/ui/SectionTitle";
+import { whatsappUrl } from "@/lib/site";
 
-const WHATSAPP_URL =
-  "https://wa.me/5592984337079?text=" +
-  encodeURIComponent("Olá João! Quero conversar sobre um projeto.");
+const WHATSAPP_URL = whatsappUrl("Olá João! Quero conversar sobre um projeto.");
 
 type Step = {
   icon: LucideIcon;

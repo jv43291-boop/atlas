@@ -21,8 +21,8 @@ export default function SistemaEstacionamentoPage() {
     <main id="conteudo" className="project-page min-h-screen">
 
       <ProjectHero
-        badge="🔵 Primeiro Projeto Real"
-        title="Sistema de Estacionamento - CREA-AM"
+        badge="🏛️ Em uso no CREA-AM"
+        title="Estacionamento do CREA-AM"
         subtitle="Sistema desenvolvido para o CREA-AM com foco no controle de acesso ao estacionamento, gerenciamento de funcionários, visitantes e auditoria administrativa."
         image="/images/projects/crea/dashboard.webp"
       />
@@ -35,15 +35,12 @@ export default function SistemaEstacionamentoPage() {
           </h2>
 
       <p className="mt-6 max-w-4xl leading-8 text-slate-400">
-  Desenvolvido inicialmente como um projeto acadêmico, o Sistema de
-  Estacionamento do CREA-AM evoluiu para uma solução utilizada pela
-  instituição. O sistema foi projetado para gerenciar o controle de acesso
-  de veículos, cadastro de usuários e administração de vagas, utilizando uma
-  arquitetura modular em PHP e controle de permissões por perfil.
-  Durante sua evolução, foi integrada a API institucional do CREA-AM para
-  autenticação de funcionários, permitindo a validação automática de usuários
-  e tornando o processo de acesso mais seguro e integrado aos sistemas da
-  organização.
+  O sistema está em uso no Conselho Regional de Engenharia e Agronomia do
+  Amazonas. Ele registra a entrada e a saída de veículos, mantém o cadastro de
+  funcionários e visitantes e guarda o histórico do que foi excluído, por quem
+  e por qual motivo. Cada pessoa vê só o que o seu perfil permite. O acesso é
+  integrado à API do próprio CREA-AM, então os funcionários são validados
+  automaticamente.
 </p>
 
 

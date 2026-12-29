@@ -22,9 +22,9 @@ export default function SistemaEscolarPage() {
     <main id="conteudo" className="project-page min-h-screen">
 
       <ProjectHero
-        badge="🟢 Primeiro Projeto"
+        badge="🎓 Gestão escolar"
         title="Sistema Escolar"
-        subtitle="Sistema de gerenciamento escolar desenvolvido utilizando PHP seguindo a arquitetura MVC. O projeto permite gerenciar alunos, professores, disciplinas e notas através de um CRUD completo integrado ao MySQL."
+        subtitle="Alunos, professores, disciplinas e notas em um só lugar, com um painel para acompanhar tudo."
         image="/images/projects/escolar/dashboard.webp"
       />
 
@@ -36,10 +36,10 @@ export default function SistemaEscolarPage() {
           </h2>
 
           <p className="mt-6 max-w-4xl leading-8 text-slate-400">
-            Este foi o primeiro sistema completo que desenvolvi utilizando
-            arquitetura MVC. Durante sua construção aprendi conceitos como
-            separação de responsabilidades, comunicação com banco de dados
-            utilizando PDO e organização de aplicações web em PHP.
+            Projeto próprio que reúne o básico da secretaria de uma escola:
+            cadastrar alunos e professores, organizar disciplinas e lançar
+            notas. Foi feito em PHP com arquitetura MVC, que separa telas,
+            regras e banco de dados e facilita a manutenção e as mudanças.
           </p>
 
         </div>
